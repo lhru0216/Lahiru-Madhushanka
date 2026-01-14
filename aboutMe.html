@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Lahiru Madushanka</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="aboutMe.css">
+
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+
+<nav>
+    <div class="nav-container">
+        <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+            <span><img src="logo.png" alt="Logo" style="width: 75px;"></span>
+        </div>
+
+        <div class="links">
+            <div class="link"><a href="index.html">Home</a></div>
+            <div class="link"><a href="aboutMe.html">About</a></div>
+            <div class="link"><a href="Skills.html">Skills</a></div>
+            <div class="link"><a href="Footprints.html">Footprints</a></div>
+            <div class="link contact-btn"><a href="ContactUs.html">Contact Us</a></div>
+        </div>
+
+        <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+    </div>
+
+    <div class="dropdown">
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="aboutMe.html">About</a>
+            <a href="Skills.html">Skills</a>
+            <a href="Footprints.html">Footprints</a>
+            <a href="ContactUs.html">Contact Us</a>
+            <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+        </div>
+    </div>
+</nav>
+
+<section class="about-section">
+    <div class="about-container">
+
+        <div class="about-image" data-aos="fade-right" data-aos-duration="1500">
+            <img src="main.png" alt="Lahiru Madushanka">
+        </div>
+
+        <div class="about-content">
+            <h1 data-aos="fade-left" data-aos-duration="1000">
+                About <span>Me</span>
+            </h1>
+
+            <p data-aos="fade-up" data-aos-delay="200">
+                My name is <strong>Lahiru Madushanka</strong>, and I am an aspiring undergraduate in Information Systems
+                with a strong academic orientation and a clearly defined long-term vision. I have been selected to pursue
+                a Bachelor of Science degree in Information Systems at Sabaragamuwa University of Sri Lanka, where my
+                primary objective is to graduate with a First Class degree through disciplined study, consistent effort,
+                and practical application of knowledge.
+            </p>
+
+            <p data-aos="fade-up" data-aos-delay="400">
+                I have a keen interest in information technology, particularly in software development, data management,
+                and modern web-based systems. I am actively studying multiple programming languages and technologies,
+                including C, C++, Java, Python, JavaScript, and database systems such as MySQL and MongoDB. In addition,
+                I am currently focusing on <strong>Artificial Intelligence and Neural Networks</strong>, aiming to
+                understand intelligent systems and their real-world applications.
+            </p>
+
+            <p data-aos="fade-up" data-aos-delay="600">
+                Alongside my academic and professional ambitions, I am highly motivated to achieve financial stability
+                and support my family. I am also deeply interested in entrepreneurship and aspire to
+                <strong>establish my own café in the future</strong>, combining creativity, business strategy, and
+                customer experience.
+            </p>
+
+            <p data-aos="fade-up" data-aos-delay="800">
+                Beyond academics and business, I have a strong passion for travel and exploring different cultures.
+                I believe travel enhances adaptability, global awareness, and personal growth. I consider myself
+                disciplined, goal-oriented, and committed to continuous learning, qualities that position me to succeed
+                in both academic and international professional environments.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+    AOS.init({ offset: 0 });
+
+    function hamburg(){
+        document.querySelector(".dropdown").style.transform = "translateY(0px)";
+    }
+    function cancel(){
+        document.querySelector(".dropdown").style.transform = "translateY(-500px)";
+    }
+</script>
+
+</body>
+</html>

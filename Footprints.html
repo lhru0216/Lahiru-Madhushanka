@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Footprints | Lahiru Madushanka</title>
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Footprints.css">
+
+    <!-- AOS -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+
+<nav>
+    <div class="nav-container">
+        <div class="logo" data-aos="zoom-in">
+            <span><img src="logo.png" alt="Logo" style="width:75px;"></span>
+        </div>
+
+        <div class="links">
+            <div class="link"><a href="index.html">Home</a></div>
+            <div class="link"><a href="aboutMe.html">About</a></div>
+            <div class="link"><a href="Skills.html">Skills</a></div>
+            <div class="link"><a href="Footprints.html">Footprints</a></div>
+            <div class="link contact-btn"><a href="ContactUs.html">Contact Us</a></div>
+        </div>
+
+        <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+    </div>
+
+    <div class="dropdown">
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="aboutMe.html">About</a>
+            <a href="Skills.html">Skills</a>
+            <a href="Footprints.html">Footprints</a>
+            <a href="ContactUs.html">Contact Us</a>
+            <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+        </div>
+    </div>
+</nav>
+
+<section class="footprints-section">
+    <h1 data-aos="fade-down">My <span>Footprints</span></h1>
+    <!-- <p class="subtitle" data-aos="fade-up">
+        A visual collection of moments, journeys, and experiences from my travels
+    </p> -->
+
+    <div class="gallery">
+
+        <div class="gallery-item" data-aos="zoom-in">
+            <img src="trip1.jpg" alt="Trip Photo 1">
+        </div>
+
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+            <img src="trip2.jpg" alt="Trip Photo 2">
+        </div>
+
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+            <img src="trip3.jpg" alt="Trip Photo 3">
+        </div>
+
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+            <img src="trip4.jpg" alt="Trip Photo 4">
+        </div>
+
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500">
+            <img src="trip6.jpeg" alt="Trip Photo 6">
+        </div>
+
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+            <img src="8trip.jpg" alt="Trip Photo 2">
+        </div>
+
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+            <img src="9trip.jpg" alt="Trip Photo 3">
+        </div>
+
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+            <img src="11trip.jpg" alt="Trip Photo 4">
+        </div>
+
+
+
+    </div>
+</section>
+
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+    AOS.init({ offset: 0 });
+
+    function hamburg(){
+        document.querySelector(".dropdown").style.transform = "translateY(0px)";
+    }
+    function cancel(){
+        document.querySelector(".dropdown").style.transform = "translateY(-500px)";
+    }
+</script>
+
+</body>
+</html>
